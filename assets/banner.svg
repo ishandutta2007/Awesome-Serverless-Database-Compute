@@ -1,0 +1,296 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#6e7681"/>
+    </linearGradient>
+    
+    <linearGradient id="pillGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#238636"/>
+      <stop offset="100%" style="stop-color:#2ea043"/>
+    </linearGradient>
+    
+    <linearGradient id="pillGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1f6feb"/>
+      <stop offset="100%" style="stop-color:#388bfd"/>
+    </linearGradient>
+    
+    <linearGradient id="pillGradient3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#9e6bff"/>
+      <stop offset="100%" style="stop-color:#bc8cff"/>
+    </linearGradient>
+    
+    <linearGradient id="pillGradient4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#d29922"/>
+      <stop offset="100%" style="stop-color:#e3b341"/>
+    </linearGradient>
+    
+    <linearGradient id="pillGradient5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#da3633"/>
+      <stop offset="100%" style="stop-color:#f85149"/>
+    </linearGradient>
+    
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3"/>
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.3"/>
+    </linearGradient>
+    
+    <!-- Glow filter -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Soft glow for title -->
+    <filter id="titleGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Floating particles -->
+    <radialGradient id="particleGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="320" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern -->
+  <g opacity="0.03">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+  </g>
+  
+  <!-- Animated flowing lines in background -->
+  <g filter="url(#glow)">
+    <path d="M -100,100 Q 300,50 700,150 Q 1100,250 1300,100" 
+          fill="none" stroke="url(#flowGradient)" stroke-width="2" stroke-dasharray="10,5">
+      <animate attributeName="d" 
+               dur="8s" 
+               repeatCount="indefinite"
+               values="M -100,100 Q 300,50 700,150 Q 1100,250 1300,100;
+                       M -100,120 Q 300,80 700,120 Q 1100,200 1300,130;
+                       M -100,100 Q 300,50 700,150 Q 1100,250 1300,100"/>
+    </path>
+    
+    <path d="M -100,200 Q 300,250 700,150 Q 1100,50 1300,200" 
+          fill="none" stroke="url(#flowGradient)" stroke-width="1.5" stroke-dasharray="15,10" opacity="0.6">
+      <animate attributeName="d" 
+               dur="10s" 
+               repeatCount="indefinite"
+               values="M -100,200 Q 300,250 700,150 Q 1100,50 1300,200;
+                       M -100,180 Q 300,220 700,180 Q 1100,80 1300,170;
+                       M -100,200 Q 300,250 700,150 Q 1100,50 1300,200"/>
+    </path>
+    
+    <path d="M -100,50 Q 300,100 700,50 Q 1100,200 1300,80" 
+          fill="none" stroke="url(#flowGradient)" stroke-width="1" stroke-dasharray="8,8" opacity="0.4">
+      <animate attributeName="d" 
+               dur="12s" 
+               repeatCount="indefinite"
+               values="M -100,50 Q 300,100 700,50 Q 1100,200 1300,80;
+                       M -100,80 Q 300,40 700,100 Q 1100,150 1300,60;
+                       M -100,50 Q 300,100 700,50 Q 1100,200 1300,80"/>
+    </path>
+  </g>
+  
+  <!-- Floating animated particles -->
+  <g>
+    <circle cx="100" cy="80" r="3" fill="url(#particleGradient)" opacity="0.6">
+      <animate attributeName="cy" values="80;60;80" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="100;110;100" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.6;0.2;0.6" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="200" cy="200" r="2" fill="url(#particleGradient)" opacity="0.5">
+      <animate attributeName="cy" values="200;180;200" dur="3.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="200;215;200" dur="4.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="350" cy="60" r="2.5" fill="url(#particleGradient)" opacity="0.4">
+      <animate attributeName="cy" values="60;40;60" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="350;365;350" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.4;0.15;0.4" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="250" r="2" fill="url(#particleGradient)" opacity="0.5">
+      <animate attributeName="cy" values="250;230;250" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="500;510;500" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="650" cy="40" r="3" fill="url(#particleGradient)" opacity="0.5">
+      <animate attributeName="cy" values="40;25;40" dur="3s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="650;665;650" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800" cy="280" r="2" fill="url(#particleGradient)" opacity="0.4">
+      <animate attributeName="cy" values="280;260;280" dur="5.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="800;815;800" dur="6.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="950" cy="100" r="2.5" fill="url(#particleGradient)" opacity="0.6">
+      <animate attributeName="cy" values="100;80;100" dur="4.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="950;960;950" dur="5.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.6;0.2;0.6" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="180" r="2" fill="url(#particleGradient)" opacity="0.5">
+      <animate attributeName="cy" values="180;160;180" dur="3.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="1100;1110;1100" dur="4.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.5;0.15;0.5" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Animated floating pills/cards in background -->
+  <g transform="translate(150, 40)">
+    <!-- Pill 1: Serverless -->
+    <g filter="url(#glow)">
+      <rect x="0" y="0" rx="20" ry="20" width="140" height="40" fill="url(#pillGradient1)" opacity="0.15">
+        <animate attributeName="x" values="0;10;0" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+        <animate attributeName="y" values="0;-5;0" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      </rect>
+      <text x="70" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="url(#pillGradient1)" opacity="0.4">Serverless</text>
+    </g>
+    
+    <!-- Pill 2: Scale-to-Zero -->
+    <g transform="translate(160, 0)" filter="url(#glow)">
+      <rect x="0" y="0" rx="20" ry="20" width="150" height="40" fill="url(#pillGradient2)" opacity="0.15">
+        <animate attributeName="x" values="0;-10;0" dur="5.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+        <animate attributeName="y" values="0;8;0" dur="6.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      </rect>
+      <text x="75" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="url(#pillGradient2)" opacity="0.4">Scale-to-Zero</text>
+    </g>
+    
+    <!-- Pill 3: Branching -->
+    <g transform="translate(320, 0)" filter="url(#glow)">
+      <rect x="0" y="0" rx="20" ry="20" width="130" height="40" fill="url(#pillGradient3)" opacity="0.15">
+        <animate attributeName="x" values="0;8;0" dur="6.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+        <animate attributeName="y" values="0;-6;0" dur="7.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      </rect>
+      <text x="65" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="url(#pillGradient3)" opacity="0.4">Branching</text>
+    </g>
+    
+    <!-- Pill 4: Edge -->
+    <g transform="translate(460, 0)" filter="url(#glow)">
+      <rect x="0" y="0" rx="20" ry="20" width="110" height="40" fill="url(#pillGradient4)" opacity="0.15">
+        <animate attributeName="x" values="0;-8;0" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+        <animate attributeName="y" values="0;7;0" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      </rect>
+      <text x="55" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="url(#pillGradient4)" opacity="0.4">Edge</text>
+    </g>
+    
+    <!-- Pill 5: Distributed SQL -->
+    <g transform="translate(580, 0)" filter="url(#glow)">
+      <rect x="0" y="0" rx="20" ry="20" width="160" height="40" fill="url(#pillGradient5)" opacity="0.15">
+        <animate attributeName="x" values="0;12;0" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+        <animate attributeName="y" values="0;-4;0" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+      </rect>
+      <text x="80" y="26" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="url(#pillGradient5)" opacity="0.4">Distributed SQL</text>
+    </g>
+  </g>
+  
+  <!-- Animated connection nodes -->
+  <g>
+    <circle cx="200" cy="160" r="6" fill="#58a6ff" opacity="0.3">
+      <animate attributeName="r" values="6;10;6" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.6;0.3" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="160" r="6" fill="#a371f7" opacity="0.3">
+      <animate attributeName="r" values="6;10;6" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+      <animate attributeName="opacity" values="0.3;0.6;0.3" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+    </circle>
+    <circle cx="600" cy="160" r="6" fill="#f78166" opacity="0.3">
+      <animate attributeName="r" values="6;10;6" dur="3s" repeatCount="indefinite" begin="1s"/>
+      <animate attributeName="opacity" values="0.3;0.6;0.3" dur="3s" repeatCount="indefinite" begin="1s"/>
+    </circle>
+    <circle cx="800" cy="160" r="6" fill="#2ea043" opacity="0.3">
+      <animate attributeName="r" values="6;10;6" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+      <animate attributeName="opacity" values="0.3;0.6;0.3" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+    </circle>
+    <circle cx="1000" cy="160" r="6" fill="#d29922" opacity="0.3">
+      <animate attributeName="r" values="6;10;6" dur="3s" repeatCount="indefinite" begin="2s"/>
+      <animate attributeName="opacity" values="0.3;0.6;0.3" dur="3s" repeatCount="indefinite" begin="2s"/>
+    </circle>
+    
+    <!-- Connecting lines between nodes -->
+    <line x1="206" y1="160" x2="394" y2="160" stroke="#58a6ff" stroke-width="1" stroke-dasharray="5,5" opacity="0.2">
+      <animate attributeName="stroke-dashoffset" values="0;20;0" dur="2s" repeatCount="indefinite"/>
+    </line>
+    <line x1="406" y1="160" x2="594" y2="160" stroke="#a371f7" stroke-width="1" stroke-dasharray="5,5" opacity="0.2">
+      <animate attributeName="stroke-dashoffset" values="0;20;0" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+    </line>
+    <line x1="606" y1="160" x2="794" y2="160" stroke="#f78166" stroke-width="1" stroke-dasharray="5,5" opacity="0.2">
+      <animate attributeName="stroke-dashoffset" values="0;20;0" dur="2s" repeatCount="indefinite" begin="1s"/>
+    </line>
+    <line x1="806" y1="160" x2="994" y2="160" stroke="#2ea043" stroke-width="1" stroke-dasharray="5,5" opacity="0.2">
+      <animate attributeName="stroke-dashoffset" values="0;20;0" dur="2s" repeatCount="indefinite" begin="1.5s"/>
+    </line>
+  </g>
+  
+  <!-- Title - FOREGROUND -->
+  <text x="600" y="135" text-anchor="middle" 
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" 
+        font-size="42" font-weight="800" 
+        fill="url(#titleGradient)" 
+        filter="url(#titleGlow)"
+        letter-spacing="0.5px">
+    Awesome Serverless Database Compute
+  </text>
+  
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="185" text-anchor="middle" 
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" 
+        font-size="18" font-weight="400" 
+        fill="url(#subtitleGradient)"
+        letter-spacing="0.3px">
+    Disaggregated Storage &amp; Compute • Scale-to-Zero • Database Branching • Edge Databases • Distributed SQL
+  </text>
+  
+  <!-- Badge row - FOREGROUND -->
+  <g transform="translate(600, 225)">
+    <g transform="translate(-280, 0)">
+      <rect x="0" y="0" rx="12" ry="12" width="100" height="28" fill="#1f6feb" opacity="0.9"/>
+      <text x="50" y="19" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="white">11+ Platforms</text>
+    </g>
+    <g transform="translate(-170, 0)">
+      <rect x="0" y="0" rx="12" ry="12" width="100" height="28" fill="#238636" opacity="0.9"/>
+      <text x="50" y="19" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="white">25+ Open Source</text>
+    </g>
+    <g transform="translate(-60, 0)">
+      <rect x="0" y="0" rx="12" ry="12" width="100" height="28" fill="#9e6bff" opacity="0.9"/>
+      <text x="50" y="19" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="white">Curated List</text>
+    </g>
+    <g transform="translate(50, 0)">
+      <rect x="0" y="0" rx="12" ry="12" width="100" height="28" fill="#d29922" opacity="0.9"/>
+      <text x="50" y="19" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="white">Dec 2026</text>
+    </g>
+    <g transform="translate(160, 0)">
+      <rect x="0" y="0" rx="12" ry="12" width="100" height="28" fill="#da3633" opacity="0.9"/>
+      <text x="50" y="19" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="white">Community Driven</text>
+    </g>
+  </g>
+  
+  <!-- Subtle bottom accent line -->
+  <line x1="200" y1="300" x2="1000" y2="300" stroke="url(#titleGradient)" stroke-width="1" opacity="0.3"/>
+</svg>
