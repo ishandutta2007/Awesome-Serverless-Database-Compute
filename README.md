@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Serverless-Database-Compute/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Serverless-Database-Compute?style=flat-square&color=yellow&logo=github" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Serverless-Database-Compute/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Serverless-Database-Compute?style=flat-square&color=yellow&logo=github" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Serverless-Database-Compute/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Serverless-Database-Compute?style=flat-square&color=orange&logo=github" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Serverless-Database-Compute/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Serverless-Database-Compute?style=flat-square&color=red&logo=github" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Serverless-Database-Compute/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Serverless-Database-Compute?style=flat-square&color=blue&logo=opensourceinitiative" alt="License" /></a>
@@ -45,9 +45,9 @@ The **Serverless Database Compute** market is estimated at **$15–20B+ ARR (202
 
 ## 🔧 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Supabase](https://github.com/supabase/supabase)** [![Stars](https://img.shields.io/github/stars/supabase/supabase?style=social)](https://github.com/supabase/supabase/stargazers) | 115,963 ⭐ | Open-source Firebase alternative: PostgreSQL + Supavisor (connection pooling) + PostgREST (instant REST/GraphQL) + Realtime + Auth + Storage + Edge Functions |
 | **[TiDB](https://github.com/pingcap/tidb)** [![Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social)](https://github.com/pingcap/tidb/stargazers) | 40,817 ⭐ | Distributed SQL & HTAP database: stateless TiDB compute nodes + TiKV (row) & TiFlash (columnar) storage; MySQL-compatible, vector search, auto-scaling |
@@ -99,7 +99,7 @@ Combine these building blocks for a complete **open-source Serverless Database C
 
 1. **Fork** the repo
 2. **Add/edit entries** in `README.md` (follow existing table format)
-3. **Include**: name, link, 1–2 sentence description, category (SaaS vs OSS), pricing/free-tier (for SaaS), stars (for OSS)
+3. **Include**: name, link, 1–2 sentence description, category (SaaS vs OSS), pricing/free-tier (for SaaS), GitHub_Stars (for OSS)
 4. **Submit PR** with a short explanation
 
 ---
@@ -129,7 +129,7 @@ Your support keeps this list updated and comprehensive!
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Pricing, free tiers, and valuations are **approximate** as of **December 2026** and may change.
 - Always verify details on official vendor/project pages before making architectural decisions.
-- Open-source star counts are fetched from GitHub API at time of update.
+- Open-source Stars_Counts are fetched from GitHub API at time of update.
 
 ---
 
